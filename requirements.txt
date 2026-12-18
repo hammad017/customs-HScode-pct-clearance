@@ -1,0 +1,18 @@
+# Core dependencies for PCT Clearance Workbench (CSC441 NLP Lab — Fall 2026)
+pandas
+numpy
+nltk
+scikit-learn
+joblib
+chromadb
+sentence-transformers
+streamlit
+
+# Note: stdlib modules (re, urllib.request) require no installation.
+# If src/03_build_rag.py imports an external PDF reader, uncomment the matching line below:
+# pypdf
+# pdfplumber
+# pymupdf
+#
+# Optional: uncomment only if speed.py or another local script uses them:
+# python-dotenv
